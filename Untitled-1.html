@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Te Amo 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: white;
+      text-align: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.2em;
+    }
+
+    button {
+      background: white;
+      color: #ff4f7a;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1em;
+      border-radius: 25px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    .heart {
+      font-size: 2em;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    .game {
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Te amo 💖</h1>
+    <p>Esse site é só pra te lembrar o quanto você é especial pra mim.</p>
+    <div class="heart">❤️</div>
+
+    <!-- Joguinho 1 -->
+    <div class="game">
+      <h2>Joguinho do Amor 💘</h2>
+      <p>Clique no botão e veja o que eu sinto:</p>
+      <button onclick="mostrarAmor()">Clique aqui</button>
+      <p id="resultado"></p>
+    </div>
+
+    <!-- Joguinho 2 -->
+    <div class="game">
+      <h2>Quiz do Amor 💌</h2>
+      <p>Você sabe o quanto eu te amo?</p>
+      <button onclick="quiz('muito')">Muito</button>
+      <button onclick="quiz('demais')">Demais</button>
+      <button onclick="quiz('infinito')">Infinito</button>
+      <p id="quizResultado"></p>
+    </div>
+  </div>
+
+  <script>
+    function mostrarAmor() {
+      const frases = [
+        "Eu te amo mais do que palavras conseguem dizer 💕",
+        "Meu coração é todinho seu ❤️",
+        "Você é o melhor capítulo da minha vida 💖",
+        "Amar você é fácil demais 💘"
+      ];
+      const aleatoria = Math.floor(Math.random() * frases.length);
+      document.getElementById("resultado").innerText = frases[aleatoria];
+    }
+
+    function quiz(resposta) {
+      if (resposta === "infinito") {
+        document.getElementById("quizResultado").innerText =
+          "ACERTOU 😍 Meu amor por você é infinito ♾️❤️";
+      } else {
+        document.getElementById("quizResultado").innerText =
+          "Errou 😜 É muito mais que isso… é infinito ❤️";
+      }
+    }
+  </script>
+
+</body>
+</html>
